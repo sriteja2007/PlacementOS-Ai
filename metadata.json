@@ -1,0 +1,8 @@
+{
+  "name": "PlacementOS AI",
+  "description": "A comprehensive placement management system powered by Gemini AI, featuring an AI career coach, resume analyzer, and interview preparation suite.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
